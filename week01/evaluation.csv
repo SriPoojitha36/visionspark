@@ -1,0 +1,4 @@
+Test,Expected behavior,Actual behavior
+T01,"Four categories are allowlisted; invalid labels and empty replies are rejected.","PASS - allowlist and invalid-response checks passed"
+T02,"Twelve distinct messages are evaluated and the mock is visibly identified.","PASS - 12/12 records evaluated in MOCK mode; 11/12 categories matched (R03 'reading room' was classified as other)"
+T03,"Two prompt versions and a held-out input list are submitted.","PASS - zero-shot and few-shot prompts plus held-out.csv submitted"

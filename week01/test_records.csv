@@ -1,0 +1,13 @@
+id,expected_category,message
+R01,library,Can I extend a book loan?
+R02,library,Where is the library help desk?
+R03,library,Is the reading room open this evening?
+R04,exams,Where can I read the final exam instructions?
+R05,exams,Do exams require an identity card?
+R06,exams,How do I submit an exam appeal?
+R07,laboratory,Where can I find lab safety goggles?
+R08,laboratory,Can I reserve an experiment bench?
+R09,laboratory,What time does the physics laboratory open?
+R10,other,How do I replace my student card?
+R11,other,Where is the student services office?
+R12,other,How can I update my emergency contact?

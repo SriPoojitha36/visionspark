@@ -1,0 +1,9 @@
+id,expected_category,message
+H01,library,Can I extend a book loan?
+H02,library,Where is the library help desk?
+H03,exams,Where can I read the final exam instructions?
+H04,exams,Do exams require an identity card?
+H05,laboratory,Where can I find lab safety goggles?
+H06,laboratory,Can I reserve an experiment bench?
+H07,other,How do I replace my student card?
+H08,other,Where is the student services office?
