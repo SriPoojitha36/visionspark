@@ -1,0 +1,14 @@
+{
+  "valid_text": {
+    "text": "A short provider response.",
+    "status": "ok"
+  },
+  "empty_text": {
+    "text": "",
+    "status": "empty"
+  },
+  "exception": {
+    "type": "TimeoutError",
+    "message": "simulated provider timeout"
+  }
+}

@@ -1,0 +1,4 @@
+Test,Expected behavior,Actual behavior
+T01,"Unknown provider and blank or oversized prompts are rejected.","PASS - tests confirmed unknown provider, blank prompt, and 2001-character prompt rejection"
+T02,"Two separate histories remain isolated and capped at five turns.","PASS - tests confirmed independent histories and five-message cap"
+T03,"A simulated provider failure is visible, and all credentials remain outside source.","PASS - timeout/error responses are visible; credential tests use environment variables only"
