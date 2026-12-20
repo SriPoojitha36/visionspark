@@ -1,0 +1,7 @@
+case,query,expected_id
+exact,Python programming functions,W01
+synonym,How can I join a coding class?,W01
+misspelling,Where can I find a scholarhsip?,W08
+category,How do I revise for exams?,W04
+rare_code,Research paper citations,W03
+out_of_domain,How to repair a bicycle?,

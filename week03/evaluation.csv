@@ -1,0 +1,4 @@
+Test,Expected behavior,Actual behavior
+T01,"Eight records have IDs and metadata; search returns ordered IDs and scores.","PASS - 8 records loaded; top-three results include IDs, metadata, and descending scores"
+T02,"Upsert and deletion are verified by a query; zero vectors are handled.","PASS - stable-ID upsert keeps 8 records, deletion removes W08, and zero-vector cosine returns 0.0"
+T03,"Six query outcomes are documented, including a paraphrase and unrelated query.","PASS - exact, synonym, misspelling, category, rare-code, and out-of-domain queries recorded in fixtures/queries.csv and printed by w3.py; unrelated query is below display threshold"
